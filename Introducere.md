@@ -1,1 +1,0 @@
-MQTT(MQ Telemetry Transport) este un protocol de rețea de tip publicare-abonare care permite transportul de mesaje între dispozitive. Este ideal pentru conectarea la distanță a dispozitivelor care au capabilități limitate impunând astfel constrângeri de resurse sau lățimea de bandă a rețelei este limitată.
